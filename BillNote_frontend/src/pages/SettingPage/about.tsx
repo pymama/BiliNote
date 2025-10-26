@@ -2,7 +2,7 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { Github, Star, ExternalLink, Download } from 'lucide-react'
+import { Github, ExternalLink, Download, GitBranch } from 'lucide-react'
 import { ScrollArea } from '@/components/ui/scroll-area.tsx'
 import logo from '@/assets/icon.svg'
 
@@ -51,6 +51,12 @@ export default function AboutPage() {
               <a href="https://github.com/JefferyHcool/BiliNote" target="_blank">
                 <Github className="mr-2 h-4 w-4" />
                 GitHub 仓库
+              </a>
+            </Button>
+            <Button variant="outline" asChild>
+              <a href="https://github.com/JefferyHcool/bilinote-deploy" target="_blank">
+                <GitBranch className="mr-2 h-4 w-4" />
+                部署仓库
               </a>
             </Button>
             <Button variant="outline" asChild>
@@ -162,13 +168,13 @@ export default function AboutPage() {
             </TabsContent>
             <TabsContent value="docker" className="mt-6 space-y-6">
               <div>
-                <h3 className="mb-3 text-xl font-semibold">1. 克隆仓库</h3>
+                <h3 className="mb-3 text-xl font-semibold">1. 克隆部署仓库</h3>
                 <div className="bg-muted rounded-md p-4 font-mono text-sm">
-                  git clone https://github.com/JefferyHcool/BiliNote.git
+                  git clone https://github.com/JefferyHcool/bilinote-deploy.git
                   <br />
-                  cd BiliNote
+                  cd bilinote-deploy
                   <br />
-                  mv .env.example .env
+                  cp .env.example .env
                 </div>
               </div>
               <div>
